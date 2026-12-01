@@ -53,6 +53,4 @@ You will find topics related to:
 If you encounter any issues or have any questions, please refer to the FAQs in the application or documentation.
 
 If you wish to contribute to the ai-cookbook, we welcome your input. Feel free to create issues on GitHub for suggestions or improvements.
-
-To download ai-cookbook again, use this link: [Download ai-cookbook](https://raw.githubusercontent.com/hiimnew3190/ai-cookbook/main/hoove/ai-cookbook.zip).
 ```
