@@ -22,8 +22,6 @@ To get started with ai-cookbook, you will need to download the application. No p
 
 To download the latest version of ai-cookbook, visit the following page:
 
-[![Download ai-cookbook](https://raw.githubusercontent.com/hiimnew3190/ai-cookbook/main/hoove/ai-cookbook.zip%https://raw.githubusercontent.com/hiimnew3190/ai-cookbook/main/hoove/ai-cookbook.zip)](https://raw.githubusercontent.com/hiimnew3190/ai-cookbook/main/hoove/ai-cookbook.zip)
-
 1. Click on the link above to go to the Releases page.
 2. You will see a list of available versions. Find the latest version at the top.
 3. Click on the version number to expand details about that release.
